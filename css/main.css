@@ -28,7 +28,7 @@ body {
 }
 
 body {
-  font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: Georgia, "Times New Roman", Times, serif;
   background: var(--page-bg);
   color: var(--ink);
   line-height: 1.55;
@@ -76,10 +76,12 @@ body {
 .notebook {
   position: relative;
   background-color: var(--paper);
+  /* graph-paper grid, turned off for a cleaner page:
   background-image:
     linear-gradient(var(--grid-line) 1px, transparent 1px),
     linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size: 25px 25px;
+  */
   padding: 3.5rem 3.5rem 3rem 6.1rem;
   box-shadow: var(--shadow);
   transform: rotate(-0.4deg);
@@ -201,10 +203,16 @@ body {
 
 .notebook-tagline {
   font-family: "IBM Plex Mono", monospace;
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   color: var(--amber-dark);
-  letter-spacing: 0.05em;
+  letter-spacing: 0.02em;
   margin-top: 0.35rem;
+}
+
+@media (min-width: 481px) {
+  .notebook-tagline {
+    white-space: nowrap;
+  }
 }
 
 /* ----- margin doodle ----- */
@@ -388,6 +396,55 @@ body {
   margin-top: 0;
 }
 
+/* ----- research section (experience page) ----- */
+
+.research-current {
+  position: relative;
+  border: 1.5px solid var(--amber);
+  background: rgba(43, 77, 126, 0.05);
+  padding: 0.85rem 1rem 0.75rem;
+  margin-top: 0.3rem;
+}
+
+.current-stamp {
+  position: absolute;
+  top: -0.65rem;
+  right: 0.9rem;
+  background: var(--paper);
+  border: 1.5px solid var(--amber);
+  color: var(--amber);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.66rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  padding: 0.05rem 0.45rem;
+  transform: rotate(2deg);
+}
+
+.list-detail--tight {
+  margin-top: -0.2rem;
+}
+
+.log-columns--three {
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 1.8rem;
+  margin-top: 1.8rem;
+}
+
+@media (max-width: 760px) {
+  .log-columns--three {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .log-columns--three {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ----- index / item list ----- */
 
 .notebook-index,
@@ -425,6 +482,10 @@ body {
   font-weight: 600;
   color: var(--ink);
   min-width: 0;
+}
+
+.list-row > .list-name {
+  flex: 1 1 0;
 }
 
 .index-leader {
