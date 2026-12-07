@@ -350,8 +350,8 @@ body {
 .stamp-photo {
   order: 1;
   flex-shrink: 0;
-  width: 250px;
-  height: 250px;
+  width: 195px;
+  height: 195px;
   object-fit: contain;
   object-position: center top;
 }
@@ -369,6 +369,10 @@ body {
   border-bottom: 1px solid var(--rule);
   padding-bottom: 0.35rem;
   margin: 1.6rem 0 0.9rem;
+}
+
+.header-row + .section-label {
+  margin-top: 0.6rem;
 }
 
 .notebook-title-row + .notebook-tagline + .section-label,
