@@ -23,11 +23,11 @@
     });
 
     if (isCorrect) {
-      feedback.innerHTML = 'Correct! <a href="' + CALENDLY_URL + '" target="_blank" rel="noopener noreferrer" class="molecule-inline__link">Let\'s get coffee</a> ☕';
-      feedback.className = 'molecule-inline__feedback is-correct';
+      feedback.innerHTML = 'Correct! <a href="' + CALENDLY_URL + '" target="_blank" rel="noopener noreferrer">Let\'s get coffee</a> ☕';
+      feedback.className = 'molecule__feedback is-correct';
     } else {
       feedback.textContent = 'Not quite — try again.';
-      feedback.className = 'molecule-inline__feedback is-wrong';
+      feedback.className = 'molecule__feedback is-wrong';
       input.focus();
       input.select();
     }
